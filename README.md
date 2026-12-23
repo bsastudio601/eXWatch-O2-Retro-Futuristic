@@ -133,7 +133,7 @@ The slim is 12.5mm thick in total
 
 ## Step 3: Assembly
 
-- [Print all the parts here](PRODUCTION/case)
+- [Print all the parts here with your decided version of slim or default](PRODUCTION)
 
 - now we need to prepare the case and assemble everything. 
 

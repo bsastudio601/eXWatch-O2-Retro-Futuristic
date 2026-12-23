@@ -12,13 +12,20 @@
   A simple Digital Retro Futuristic wrist watch powered by <b>attiny414</b> that runs on CR2032 3V coin cell battery</p>
 
 <p align="center">
-  <a href="https://cad.onshape.com/documents/fe9e66c05a9a5240e2d807e1/w/38821b05b851ba7336941aec/e/388c70acb3fbe5effae8ff78?renderMode=0&uiState=6b2ab9371fb9522060f1f27e">View 3D Model (Onshape)</a> ·
-
-  <a href="https://kicanvas.org/?github=https://github.com/bsastudio601/Opensource-wireless-mp3-player-Zn1/blob/main/PCB/Opensource-wireless-mp3-player.kicad_pcb"> View PCB</a>
+  <a href="https://cad.onshape.com/documents/fe9e66c05a9a5240e2d807e1/w/38821b05b851ba7336941aec/e/388c70acb3fbe5effae8ff78?renderMode=0&uiState=6b2ab9371fb9522060f1f27e">View 3D Model (Onshape) .</a>
+  <a href="https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2Fbsastudio601%2FeXWatch-O2-Retro-Futuristic%2Ftree%2Fmain%2FPCB%2Fexwatch_O2"> View PCB</a>
 </p>
 
 > [!CAUTION]
-> ** As of now do not attempt to built it. I still have to built and test it myself to make it polished. This message will be removed once im confident enough to encourage others to follow this repo. **
+> **As of now The pcb is not tested physically . I still have to built and test it myself to make it polished. This message will be removed once everything is good to go**
+
+# Note!
+
+the repo has two version of the watch. eXWatch O2 and eXWatch O2 slim.
+
+the default version is 16.5mm in thickness with pcb. and the slim version is 12.5 mm in thickness with pcb.
+
+so keep this in mind while browsing the repo and deceiding which one to build!
 
 # Contents
 - [PCB Design](#pcb-design)
@@ -43,11 +50,20 @@
 ## images of pcb and schematic 
 
 the schematic
-![Schematic](Assets/sch.png) 
+<p align="center">
+  <img src="Assets/sch.png" width="600" alt="Render of the Zn1 MP3 player case">
+</p>
+
 the normal version
-![PCB](Assets/pcb.png) 
+<p align="center">
+  <img src="Assets/pcb.png" width="600" alt="Render of the Zn1 MP3 player case">
+</p>
+
 the slim version
-![PCB](Assets/pcb_slim.png) 
+<p align="center">
+  <img src="Assets/pcb_slim.png" width="600" alt="Render of the Zn1 MP3 player case">
+</p>
+
 
 
 # Case Design
@@ -68,10 +84,15 @@ The case is meant to be printed in **clear SLA resin** (for example from JLCPCB)
 ## images of the case
 
 The Default is 16.5mm thick in total
-![Full model](Assets/case.png) 
+<p align="center">
+  <img src="Assets/case.png" width="600" alt="Render of the Zn1 MP3 player case">
+</p>
+
 
 The slim is 12.5mm thick in total
-![Top](Assets/case_slim.png) 
+<p align="center">
+  <img src="Assets/case_slim.png" width="600" alt="Render of the Zn1 MP3 player case">
+</p>
 
 
 # How to built 
@@ -94,6 +115,7 @@ The slim is 12.5mm thick in total
 - [Click here to download the code](CODE)
 
 - to actually program follow this wiring
+
 | FT232RL programmer | watch (attiny414) |
 |-----|-----|
 | TX -> 1K resistor | UPDI |
@@ -103,13 +125,8 @@ The slim is 12.5mm thick in total
 
 - after that it should apppear in arduino IDE
 
-> [!NOTE]
-> I Still did not test this but this should work there will be more info once i build it!
-
 > [!WARNING]
 > SET THE PROGRAMMERS VOLTAGE SELECT TO 3.3V. AND DO NOT PROGRAM WITH THE BATTERY INSERTED
-
-
 
 > [!CAUTION]
 > CODE IS NOT FINISHED RIGHT NOW. IT IS A PROOF OF CONEPECT TEST CODE. I CANT CODE ANY FURTHER WITHOUT TESTING WITH THE MODULES BUT EXPECT TO GET FULL RELEASE IN MID 2027.
